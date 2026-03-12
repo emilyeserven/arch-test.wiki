@@ -1,9 +1,4 @@
 > **Audience:** Backend developer responsible for Python, Redis, and PostgreSQL.
-> **Purpose:** Part 1 is context for engineers. Part 2 is a structured spec that a Claude instance will use to plan and build PRs.
-
----
-
-# Part 1: Context for Engineers
 
 ## Decisions Made
 
