@@ -1,0 +1,1 @@
+This is a personal project, no need to get fancy, but we do want a place to document decisions made.
