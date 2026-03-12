@@ -1,3 +1,5 @@
+# Monorepo Architecture
+
 > **Audience:** Backend developer responsible for Python, Redis, and PostgreSQL.
 
 ## Decisions Made
